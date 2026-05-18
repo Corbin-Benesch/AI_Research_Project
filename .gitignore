@@ -1,12 +1,16 @@
+# datasets / generated outputs
 Mosaic_Images/
 val_images/
 epoch_examples/
 runs/
+plots/
 *.fits
 *.npy
 
+# python
 __pycache__/
 *.pyc
 .venv/
 
+# mac
 .DS_Store
