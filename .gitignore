@@ -1,0 +1,12 @@
+Mosaic_Images/
+val_images/
+epoch_examples/
+runs/
+*.fits
+*.npy
+
+__pycache__/
+*.pyc
+.venv/
+
+.DS_Store

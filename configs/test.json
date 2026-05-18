@@ -1,0 +1,13 @@
+{
+  "epochs": 5,
+  "lr": 0.0001,
+  "batch_size": 16,
+
+  "n_resgroups": 2,
+  "n_resblocks": 3,
+  "n_feats": 32,
+  "reduction": 16,
+
+  "save_val_images": true,
+  "val_images_per_epoch": 10
+}
